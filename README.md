@@ -44,6 +44,7 @@ cd zepto-ai-ml-capstone
 
  Install the dependencies required for each module using its respective requirements.txt file, if available.
 
+pip install -r path/to/requirements.txt
 
 **Important:** This section is a starting point. We’ll add the exact dependency installation commands after checking which `requirements.txt` files are present.
 
